@@ -27,3 +27,8 @@ function updateHTML(configData) {
     document.querySelector("#elPhone").style.display = "none";
   }
 }
+
+document.querySelector("#pfResume").onclick = () => {
+    let url = "./Content/".concat(configData.Experience.Resume);
+    window.open(url, "_blank");
+  }
