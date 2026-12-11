@@ -19,7 +19,7 @@
   "Major": "Computer Science",
   "Minor": "Data Analytics",
   "Graduation": "June 2027",
-  "EducationText": "I am presently finishing my senior year at Seattle Pacific University, I will be graduating in june 2027 with a bachelors of science in computer science, and a minor in data analytics. At this point in time I have built several software projects, connected with peers, and begun building something new for my future.",
+  "EducationText": "I am presently finishing my senior year at Seattle Pacific University, I will be graduating in june 2027 with a Bachelors of Science in Computer Science, and a Minor in Data Analytics. At this point in time I have built several software projects, connected with peers, and begun building something new for my future.",
   "Employment": "Pressco Products",
   "Role": "CNC Engineering Technician Assistant",
   "EmploymentText": "I mainly did a mixture of database management, I.T. and data analytics for this role, and it counted for fulfilling my internship requirement.",
@@ -29,14 +29,14 @@
 },
 "Project1": {
     "Title": "Exp-Addition To The Old West",
-    "Desc": "This Project was made for the 2026 SPU Hackathon, and it was made by a friend of mine and I over the course of 3 days. We placed second in the competition for our solution to increasing learning retention rates in K through 12 students. We narrowed our scope down to 1st through 3rd and designed a point-and-click adventure math game<br><br>It has a GitHub repo and more details shown in screenshots.",
+    "Desc": "This Project was made for the 2026 SPU Hackathon, it was made over the course of 3 days by me and a friend. We placed second in the competition for our solution to the problem of learning retention rates in K through 12 students. We narrowed our scope down to 1st through 3rd Grade students and designed a point-and-click adventure math game to help increase learning retention.<br><br>It has a GitHub repo and more details shown in screenshots.",
     "GitHubRepo": "https://github.com/leggejoey/Learning-Game---SPU_Hacks",
     "MainImage": "Screenshot 2026-11-09 092648.png",
     "DetailImages": ["Screenshot 2026-11-09 092848.png", "Screenshot 2026-11-09 093009.png"]
   },
   "Project2": {
     "Title": "Introduction to Data Science Final",
-    "Desc": "This project was made for my final project in Introduction to Data Science, it was to show a webb launched application for statistics.<br><br>It does not have a GitHub repo.",
+    "Desc": "This project was made for my final project in Introduction to Data Science, it was to show a webb launched application for statistics.",
     "GitHubRepo": "",
     "MainImage": "Screenshot 2026-11-09 093744.png",
     "DetailImages": ["Screenshot 2026-11-09 093802.png", "Screenshot 2026-11-09 094008.png"]

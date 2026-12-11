@@ -683,26 +683,28 @@ body {
 }
 
 #expResume {
-    margin: -1rem 2rem 1rem 0;
+    display: flex;
+    justify-content: center;
+    margin: 0 0 2rem;
     padding: 0;
-    float: right;
-    position: relative;
-    z-index: 2;
+    float: none;
 }
 
 #pfResume {
     padding: 0.8rem 1.5rem;
-    background-color: var(--primary);
+    background-color: rgb(127, 35, 153);
     color: white;
     border: none;
     border-radius: 0.6rem;
     cursor: pointer;
-    font-weight: 600;
+    font-size: 1.4rem;
+    font-weight: 700;
     transition: var(--transition);
 }
 
 #pfResume:hover {
-    background-color: var(--primary-dark);
+    background-color: #b188be;
+    transform: translateY(-3px);
 }
 
 .experience-section h2 {
